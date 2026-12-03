@@ -1,0 +1,15 @@
+# pdf-build.log
+note=Markdown to PDF export
+command=C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/build_pdf.py
+cwd=C:\tmp\v2598
+python=3.11.9 platform=Windows-10-10.0.26300-SP0
+started=2026-12-03T20:47:32+0800
+------------------------------------------------------------------------
+EXPORTED source=memo.md pdf=docs\pdf\S1-RES-005-研究备忘录.pdf bytes=13136
+EXPORTED source=compare-table.md pdf=docs\pdf\S1-RES-005-五维对比表.pdf bytes=7110
+EXPORTED source=agenda-template.md pdf=docs\pdf\S1-RES-005-小组会议议程模板.pdf bytes=5073
+RESULT: PASS exported=3
+------------------------------------------------------------------------
+exit_code=0
+last_line=RESULT: PASS exported=3
+result=PASS

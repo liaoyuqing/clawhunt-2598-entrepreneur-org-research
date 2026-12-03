@@ -1,0 +1,19 @@
+# negative-control.log
+note=deliberate breakages must turn the checks red
+command=C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/negative_check.py
+cwd=C:\tmp\v2598
+python=3.11.9 platform=Windows-10-10.0.26300-SP0
+started=2026-12-03T20:47:31+0800
+------------------------------------------------------------------------
+root=C:\tmp\v2598
+PRISTINE exit_code=0 last=RESULT: PASS
+M1 target=AC4 sources official>=3 applied=11 mutation=dropped 11 official rows, 2 left exit_code=1 last=RESULT: FAIL FAILED_CHECKS=AC4
+M2 target=AC2 agenda 4 columns applied=9 mutation=rewrote 9 rows of the 4-column agenda table as 2 columns exit_code=1 last=RESULT: FAIL FAILED_CHECKS=AC2
+M3 target=AC3 borrowable>=5 applied=5 mutation=removed 5 of 9 borrowable items, 4 left exit_code=1 last=RESULT: FAIL FAILED_CHECKS=AC3
+RESTORED exit_code=0 last=RESULT: PASS
+mutations=3 caught=3 pristine_pass=true restored_pass=true
+RESULT: PASS
+------------------------------------------------------------------------
+exit_code=0
+last_line=RESULT: PASS
+result=PASS

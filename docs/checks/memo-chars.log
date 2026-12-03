@@ -1,0 +1,19 @@
+# memo-chars.log
+note=character counts measured with len()
+command=C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/count_chars.py
+cwd=C:\tmp\v2598
+python=3.11.9 platform=Windows-10-10.0.26300-SP0
+started=2026-12-03T20:47:32+0800
+------------------------------------------------------------------------
+cwd=C:\tmp\v2598
+memo.md              len=4946 lines=74 bytes=11604
+compare-table.md     len=1844 lines=18 bytes=4667
+agenda-template.md   len=900 lines=20 bytes=2270
+sources.csv          len=1017 lines=15 bytes=1339
+README.md            len=4793 lines=126 bytes=7722
+memo_chars=4946 range=3000-5000 in_range=true
+RESULT: PASS
+------------------------------------------------------------------------
+exit_code=0
+last_line=RESULT: PASS
+result=PASS

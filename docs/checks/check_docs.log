@@ -1,0 +1,19 @@
+# check_docs.log
+note=AC1-AC4 + memo length machine checks
+command=C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe tools/check_docs.py
+cwd=C:\tmp\v2598
+python=3.11.9 platform=Windows-10-10.0.26300-SP0
+started=2026-12-03T20:47:31+0800
+------------------------------------------------------------------------
+cwd=C:\tmp\v2598
+root=C:\tmp\v2598
+AC1 compare_cells=15 empty=0 ok=True objects=YPO,EO,Vistage missing=
+AC2 agenda_cols=4 agenda_rows=7 ok=True total_rows=7
+AC3 borrowable=9 mapped=9 inapplicable=4 ok=True
+AC4 sources=13 official=13 dates_ok=true url_whitelist_ok=true missing_cols=none bad_dates=none off_whitelist=none
+MEMO memo_chars=4946 in_range=true
+RESULT: PASS
+------------------------------------------------------------------------
+exit_code=0
+last_line=RESULT: PASS
+result=PASS
